@@ -1,3 +1,9 @@
+# Table of Contents
+1. [Title](#Title-of-document)
+2. [Sub-title](#sub-title)
+
+
+
 # Title of document
 ## Sub-title
 Documentation text
