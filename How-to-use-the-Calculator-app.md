@@ -25,4 +25,4 @@ The following steps are the same for all operations:
 
 5. Input the second number
 6. Press the "=" button 
-7. The resulting number is the sum of the numbers you input
+7. The result will be shown on your screen
