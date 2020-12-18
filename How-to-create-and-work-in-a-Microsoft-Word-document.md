@@ -32,4 +32,4 @@ As a result of following these steps on your Desktop will be a Microsoft Office 
 7. Select the whole sentence by clicking, holding and moving the mouse over it
 8. Select a new font from the "Font" tab(Times New Roman)
 9. Select a new size from the "Size" tab(12)
-10. Click on the "Save" icon in the upper left of the document. You can alternatively press "Ctrl + S" on your keyboard
+10. Click on the "Save" icon in the upper left of the document.
