@@ -17,7 +17,7 @@ You have Microsoft Office Word installed on your machine.
 4. Select a new font from the "Font" tab
 5. Select a new size from the "Size" tab
 ### 3. Saving the document
-1. Click on the "Save" icon in the upper left of the document. You can alternatively press "Ctrl + S" on your keyboard
+1. Click on the "Save" icon in the upper left of the document.
 
 ## Result
 As a result of following these steps on your Desktop will be a Microsoft Office Word file with text in it. 
