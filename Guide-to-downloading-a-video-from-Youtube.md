@@ -1,11 +1,12 @@
 ## Summary
 Here you will be able to refresh your knowledge on the steps required to download a video from Youtube. Tables with all of the values contained in the ClipGrab Download tab are also provided. 
 
-## Steps Refresher
+## Content 
+### Steps Refresher
 
 ![How to download videos with ClipGrab](https://github.com/n-boshnakov/technical-writing-practice/blob/main/ClipGrabSteps.jpg?raw=true)
 
-## Content
+### File Extension Table
 
 | File Extension | File Type |
 | :------------: | :----------: |
@@ -15,7 +16,8 @@ Here you will be able to refresh your knowledge on the steps required to downloa
 | WMV | video + audio |
 | OGG Theora | video + audio |
 
-| Quality | Resolution |
+### Video Quality Table
+| Video Quality | Resolution |
 | :------------: | :----------: |
 | 144p | 176×144 |
 | 240p | 320×240 |
