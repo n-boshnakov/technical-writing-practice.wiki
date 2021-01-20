@@ -16,7 +16,7 @@ You need to have:
 6. Click on OK
 
 ## Result
-After completing these steps, ClipGrab will change your target path. 
+After completing these steps, ClipGrab will save your videos to the new target path. 
 
 ## Example
 1. Open ClipGrab
