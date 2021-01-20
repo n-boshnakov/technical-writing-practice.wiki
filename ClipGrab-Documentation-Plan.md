@@ -12,5 +12,4 @@ The contact person for the documentation project is Nikolay Boshnakov.
 | How to download a video from YouTube | Task | This page will guide the user through downloading a video from YouTube using ClipGrab | Nikolay Boshnakov | Finished  | https://github.com/n-boshnakov/technical-writing-practice/wiki/How-to-download-a-video-from-YouTube |
 | How to change the application language | Task | This page will guide the user through changing the language of the application | Nikolay Boshnakov | Finished | https://github.com/n-boshnakov/technical-writing-practice/wiki/How-to-change-the-application-language-in-ClipGrab |
 | How to change the download path of the application | Task | This page will guide the user through changing the download path of the application | Nikolay Boshnakov |  In Progress | NULL |
-| How to change the clip file type | Task | This page will guide the user through changing the type of the downloaded clip | Nikolay Boshnakov |  Not Started | NULL |
-| How to change the clip quality | Task | This page will guide the user through changing the quality of the downloaded clip | Nikolay Boshnakov |  Not Started | NULL |
+| References | Reference | This page will present references to the user | Nikolay Boshnakov |  Not Started | NULL |
