@@ -1,15 +1,12 @@
 ## Summary
-In this documentation you will learn about the application ClipGrab and how to use it to download videos from Youtube. 
+In this documentation you will learn about the application ClipGrab what if offers when downloading videos from Youtube. 
 
 ## Detailed Overview
 ClipGrab is an application that allows its users to easily and quickly download videos from Youtube. They can change the file type and quality of the video, as well as modify other attributes. 
 
-Downloading a video from ClipGrab can be as easy as following these simple steps:
-
-![Video Download from ClipGrab](https://github.com/n-boshnakov/technical-writing-practice/blob/main/ClipGrab%20Blue.jpg?raw=true)
+ClipGrab can convert the video to MP3, MPEG4, WMV, OGG and OGG Vorbis. 
 
 ## Example
-* First you have to open ClipGrab
-* Then you need to copy your video's URL
-* Paste the video URL into ClipGrab
-* Download the video
+With ClipGrab you can:
+* Download a clip from Youtube as a video file
+* Download a clip from Youtube as an audio file
