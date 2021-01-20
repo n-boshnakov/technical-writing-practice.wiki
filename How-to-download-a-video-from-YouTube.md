@@ -2,9 +2,9 @@
 By following the steps outlined here you will be able to download a video from Youtube in ClipGrab.
 
 ## Prerequisites
-You need: 
-* to have ClipGrab installed on your computer
-* to have a Youtube video URL copied to your clipboard
+You need to have: 
+* ClipGrab installed on your computer
+* a Youtube video URL copied to your clipboard
 
 ## Steps
 ### Download a video
