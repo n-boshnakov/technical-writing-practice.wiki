@@ -1,5 +1,5 @@
 ## Summary
-In this documentation you will learn about the application ClipGrab what if offers when downloading videos from Youtube. 
+In this documentation you will learn about the application ClipGrab and the options it presents when downloading videos from Youtube. 
 
 ## Detailed Overview
 ClipGrab is an application that allows its users to easily and quickly download videos from Youtube. They can change the file type and quality of the video, as well as modify other attributes. 
