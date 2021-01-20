@@ -1,5 +1,5 @@
 ## Summary
-Here you will be able to refresh your knowledge on the steps required to download a video from Youtube. A table with all of the values contained in the ClipGrab Download tab will also be provided. 
+Here you will be able to refresh your knowledge on the steps required to download a video from Youtube. Tables with all of the values contained in the ClipGrab Download tab are also provided. 
 
 ## Steps Refresher
 
