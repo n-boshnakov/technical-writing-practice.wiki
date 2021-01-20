@@ -4,7 +4,7 @@ In this documentation you will learn about the application ClipGrab what if offe
 ## Detailed Overview
 ClipGrab is an application that allows its users to easily and quickly download videos from Youtube. They can change the file type and quality of the video, as well as modify other attributes. 
 
-ClipGrab can convert the video to MP3, MPEG4, WMV, OGG and OGG Vorbis. 
+ClipGrab can convert the video to MP3, MPEG4, WMV, OGG and OGG Vorbis. It also supports over 20 languages, among which are English, Russian, German and Spanish.
 
 ## Example
 With ClipGrab you can:
