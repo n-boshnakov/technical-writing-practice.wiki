@@ -2,8 +2,7 @@
 By following the steps outlined here you will be able to change the application language of ClipGrab.
 
 ## Prerequisites
-You need to have:
-* ClipGrab installed on your computer
+You need to have ClipGrab installed on your computer.
 
 ## Steps
 ### Navigate to the Language tab
