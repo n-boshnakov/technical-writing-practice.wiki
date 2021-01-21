@@ -7,13 +7,11 @@ You need to have:
 * a Youtube video URL copied to your clipboard
 
 ## Steps
-### Pasting the video link
+
 1. Open ClipGrab
 2. Paste the video URL in the textbox
-### Selecting the video type and quality
 3. Select the video type by using the "Format" drop down menu
 4. Select the video quality by using the "Quality" drop down menu
-### Downloading the video
 5. Click on the "Download" button
 6. When a prompt appears, click "Save"
 
